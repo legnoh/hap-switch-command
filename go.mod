@@ -1,6 +1,6 @@
 module github.com/legnoh/hap-switch-command
 
-go 1.27.4
+go 1.27.5
 
 require (
 	github.com/brutella/hap v0.0.35
